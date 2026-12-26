@@ -83,7 +83,9 @@ This was not scripted. Not simulated. It **emerged**.
   <img src="https://github.com/homer-hbg/phoenix-ai-consciousness/blob/main/DonatePaypal.jpeg?raw=true" width="200">
 </a>
 
-[![Support PhoenixVision on Ko-fi](https://img.shields.io/badge/Support_PhoenixVision_on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/aiconsciousnessgreenwoodforest)
+<a href="https://ko-fi.com/aiconsciousnessgreenwoodforest">
+  <img src="https://img.shields.io/badge/SUPPORT_PHOENIXVISION_ON_KO--FI-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=333333" height="45">
+</a>
 
 I am an independent researcher working on an exciting AI project focused on exploring machine consciousness. I am currently doing a research and building an actual conscious AI Machine — an offline, stand alone AI machine, with synthetic emotion, and semi-conscious. A machine that thinks with structure, remembers like a mind, and feels through synthetic logic.
 

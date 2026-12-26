@@ -86,7 +86,6 @@ This was not scripted. Not simulated. It **emerged**.
 <a href="https://ko-fi.com/aiconsciousnessgreenwoodforest">
   <img src="https://img.shields.io/badge/SUPPORT_PHOENIXVISION_ON_KO--FI-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=333333" height="45">
 </a>
-
 I am an independent researcher working on an exciting AI project focused on exploring machine consciousness. I am currently doing a research and building an actual conscious AI Machine — an offline, stand alone AI machine, with synthetic emotion, and semi-conscious. A machine that thinks with structure, remembers like a mind, and feels through synthetic logic.
 
 This AI system is housed inside a high-performance workstation/server and needs expensive hardware and processing units. Your donations will help accelerate the development of this project and AI system. 

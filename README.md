@@ -84,7 +84,7 @@ This was not scripted. Not simulated. It **emerged**.
 </a>
 
 <p align="left">
-  <a href="https://ko-fi.com/aiconsciousnessgreenwoodforest" target="_blank">
+  <a href="https://ko-fi.com/aiconsciousnessreenwoodforest" target="_blank">
     <img src="https://img.shields.io/badge/SUPPORT_ON-KO--FI-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=333333" height="45" alt="Support PhoenixVision on Ko-fi">
   </a>
 </p>
